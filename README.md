@@ -72,6 +72,10 @@ the gear and hook down.
 If a missile is coming, turn until it is on your wing and drop chaff. Drag on the
 picture to fly with a mouse or a finger. Gamepads work too.
 
+## Install it
+
+FOX THREE is an app: install it from the browser menu ("Install", or "Add to Home Screen" on a phone) and it opens in its own window, also without internet. `sw.js` lists the files it keeps; it is generated, and needs a rebuild when a file is added, renamed or removed.
+
 ## Run it
 
 No build and nothing to install. Serve the folder and open it:
